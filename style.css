@@ -1,0 +1,175 @@
+body {
+    background-color: #f4f4f9;
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+
+
+h1 {
+    color: #2c3e50;
+    border-bottom: 4px solid #3498db;
+    padding-bottom: 10px;
+}
+
+
+.card {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.02); 
+}
+
+
+ul {
+    list-style-type: "📌 "; 
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+
+.reclamacoes {
+    border-left: 6px solid #e74c3c;
+}
+
+
+.elogios {
+    border-left: 6px solid #2ecc71;
+}
+
+
+footer {
+    margin-top: 30px;
+    font-style: italic;
+    color: #7f8c8d;
+}
+
+/* 1. Animação de entrada (Fade In de baixo para cima) */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 2. Aplicação da animação nos Cards */
+.card {
+    background-color: #ffffff;
+    width: 95%;
+    max-width: 650px;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    border-top: 6px solid #ffd600;
+    
+    /* Faz o card surgir suavemente */
+    animation: fadeInUp 0.8s ease backwards;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Delay para os cards não aparecerem todos juntos (efeito cascata) */
+.card:nth-child(2) { animation-delay: 0.2s; }
+.card:nth-child(3) { animation-delay: 0.4s; }
+.card:nth-child(4) { animation-delay: 0.6s; }
+
+/* 3. Efeito de "Levitar" ao passar o mouse */
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+
+
+li:hover {
+    background: #f0f7ff;
+}
+
+/* 5. Ícones antes do texto (Opcional, mas fica massa) */
+li::before {
+    content: "📍";
+    margin-right: 10px;
+    color: #ffffff;
+}
+
+.reclamacoes li::before {
+    content: "🔥";
+}
+
+/* 6. Ajuste na Imagem para ela não ser sem graça */
+img {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.4s;
+}
+
+img:hover {
+    transform: rotate(2deg) scale(1.05);
+}
+ .stars, .stars2, .stars3 {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: transparent url('https://cdn.pixabay.com/photo/2017/02/18/01/26/background-2076334_1280.jpg') repeat;
+    z-index: -1;
+}
+.stars { animation: moveStars 50s linear infinite; }
+.stars2 { animation: moveStars 100s linear infinite; opacity: 0.5; }
+.stars3 { animation: moveStars 150s linear infinite; opacity: 0.3; }
+
+@keyframes moveStars {
+    from { background-position: 0 0; }
+    to { background-position: -10000px 5000px; }
+}
+
+
+
+
+
+.final-section {
+    text-align: center;
+    border-top: 6px solid #e91e63; /* Rosa/Pink para o momento fofo */
+}
+
+.btn-final {
+    background-color: #e91e63;
+    color: rgb(139, 228, 255);
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(233, 30, 99, 0.3);
+    margin-top: 10px;
+}
+
+.btn-final:hover {
+    transform: scale(1.1);
+    background-color: #c2185b;
+    box-shadow: 0 6px 20px rgba(233, 30, 99, 0.5);
+}
+
+
